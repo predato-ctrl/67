@@ -1,0 +1,18 @@
+{
+  "name": "Предатель — онлайн-игра",
+  "short_name": "Предатель",
+  "description": "Колесо фортуны, задания, саботаж и собрания. Онлайн-игра для компании.",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a12",
+  "theme_color": "#070a12",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

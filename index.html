@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070a12">
+  <meta name="description" content="«Предатель» — онлайн-игра для компании: колесо фортуны, задания, саботаж, собрания и геолокация на карте.">
+  <title>Предатель — онлайн-игра с геолокацией</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070a12'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%232dd4bf' stroke-width='4'/%3E%3Cpath d='M32 10v44M10 32h44M16.5 16.5l31 31M47.5 16.5l-31 31' stroke='%23f43f5e' stroke-width='2' opacity='.6'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles-screens.css">
+  <link rel="stylesheet" href="/styles-overlays.css">
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true">
+    <div class="blob blob-teal"></div>
+    <div class="blob blob-red"></div>
+    <div class="grid-lines"></div>
+  </div>
+
+  <div id="connectionBadge" class="connection-badge" hidden>
+    <span class="connection-dot"></span>
+    <span id="connectionText">Переподключение…</span>
+  </div>
+
+  <main id="app" aria-live="polite">
+    <div class="loading-screen">
+      <div class="loading-logo">🕵️</div>
+      <p>Загружаем игру…</p>
+    </div>
+  </main>
+
+  <div id="modalRoot"></div>
+  <div id="toasts" class="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div class="noscript">Для игры нужен JavaScript. Включите его в настройках браузера.</div>
+  </noscript>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/shared.js"></script>
+  <script src="/game-ui.js"></script>
+  <script src="/modals-ui.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
